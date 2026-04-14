@@ -1,0 +1,22 @@
+
+CUDA_VISIBLE_DEVICES=3 MERGE_WORKERS=4 DEVICE=cuda bash script/example.sh --merge-only --merge-from-bundle
+
+
+
+CUDA_VISIBLE_DEVICES=3 DEVICE=cuda MERGE_WORKERS=6 bash script/example2.sh
+
+
+cd /NAS/huangkx/yhpi/model_merge/3D-manifold-based-merge && \
+CUDA_VISIBLE_DEVICES=1 \
+MODEL_DIR="${PWD}/artifacts/merge_three_experts/merged-hf-model" \
+OUT_DIR="${PWD}/artifacts/bench_results/coding_merge_three_experts" \
+MAX_EXAMPLES=50 \
+bash script/bench_coding.sh
+
+
+cd /NAS/huangkx/yhpi/model_merge/3D-manifold-based-merge && \
+CUDA_VISIBLE_DEVICES=1 \
+MODEL_DIR="${PWD}/qwen-model/RL/ReasonFlux-Coder-7B" \
+OUT_DIR="${PWD}/artifacts/bench_results/coding_reasonflux_coder_7b" \
+MAX_EXAMPLES=50 \
+bash script/bench_coding.sh
