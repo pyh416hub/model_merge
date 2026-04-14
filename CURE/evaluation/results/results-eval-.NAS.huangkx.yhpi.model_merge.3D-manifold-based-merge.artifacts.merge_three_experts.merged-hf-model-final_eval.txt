@@ -1,0 +1,9 @@
+code acc (average proportion of tasks the generated code can pass): 0.5274298597194389
+code accumulate acc (average proportion of unit tests the generated code can pass): 0.5814754509018036
+estimated unit test acc (average proportion of tasks that the generated unit test can pass all correct code): 0.6685883997204752
+estimated unit test accumulate acc (average proportion of correct code that the generated unit test can pass): 0.7640914847649557
+estimated p_01: 0.2404675066312998
+estimated p_00: 0.15227730753728336
+BoN setting (16, 16):
+acc: 0.6152304609218436, accumulate acc: 0.6733466933867736
+code average response length: 82.30160320641282, unit test average response length: 413.3825150300601
